@@ -1,6 +1,8 @@
 This figure shows an example to connect REAC devices and the computer running OBS with this plugin.
 
+<p align="center">
 <img src='physical-connection.svg' />
+</p>
 
 A REAC master device broadcasts audio data.
 
