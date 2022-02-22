@@ -1,5 +1,3 @@
-# Connection
-
 This figure shows an example to connect REAC devices and the computer running OBS with this plugin.
 
 <img src='physical-connection.svg' />
